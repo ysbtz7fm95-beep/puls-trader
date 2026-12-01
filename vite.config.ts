@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
-  base: '/puls-trader/',
+  base: './',
   plugins: [
     react(),
     VitePWA({
@@ -17,8 +17,8 @@ export default defineConfig({
         background_color: '#071210',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/puls-trader/',
-        scope: '/puls-trader/',
+        start_url: './',
+        scope: './',
         icons: [
           {
             src: 'pwa-192.png',
